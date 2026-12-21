@@ -1,5 +1,9 @@
 # Huffman Law Firm Website
 
+[![Checks](https://github.com/Bryant-Cook/Huffman-Law-Firm/actions/workflows/checks.yml/badge.svg)](https://github.com/Bryant-Cook/Huffman-Law-Firm/actions/workflows/checks.yml)
+
+![The Huffman Law Firm home page](docs/screenshot.png)
+
 A clean, static professional landing page and marketing website for **Huffman Law Firm, P.C.** and Justin Huffman, Esq., an attorney serving Auburn, NY and the Central New York region.
 
 ## Features
